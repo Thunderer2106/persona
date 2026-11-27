@@ -1,0 +1,5 @@
+# Hackathon materials (kept local, not pushed)
+hackathon/
+
+# macOS
+.DS_Store
